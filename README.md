@@ -1,16 +1,22 @@
-![kevinferron.com: AI Concierge services. Custom, scalable, only what you need. Developer; open source: rigswig and agent-neuron.](banner.png)
+![kftcda.com: small business systems for the AI age. A website that brings customers in, AI assistants, your tools connected. Kevin Ferron, developer; open source: rigswig and agent-neuron.](banner.png)
 
 # Kevin Ferron
 
-I'm a software developer, and I run **KFTCDA**, offering custom, scalable, only-what-you-need **AI Concierge
-services** to small businesses. Assistants draft the replies, quotes and follow-ups, and a
-person approves each one before it goes out.
+I'm a software developer, and I run **[KFTCDA](https://kftcda.com)**: **small business systems for the AI age**,
+built by one person in metro Detroit. A system has three parts, and each one works on its own:
 
-**→ [Find your kind of business](https://kevinferron.com/concierge)**: tell me about it in a few lines and see what
-an AI Concierge could take off your plate.
+1. **[The website](https://kftcda.com/websites)**: the front door. It brings customers in and is built to be found
+   on Google and in AI answers. I build it, host it and look after it, and your first month is free.
+2. **[AI Assistants](https://kftcda.com/ai-enablement)**: they draft the replies, quotes and follow-ups, and a person
+   approves each one before it goes out.
+3. **[Custom development](https://kftcda.com/pricing#tiers)**: connects the tools you already use, and fixes what's
+   broken, at a fixed price in writing.
 
+**→ [Start with the website](https://kftcda.com/websites)** · **[Find your kind of business](https://kftcda.com/concierge)** · **[Prices](https://kftcda.com/pricing)**
 
-**→ [Every business type](https://kevinferron.com/for)** · **[KFTCDA Elite AI Enablement](https://kevinferron.com/kftcda/ai-enablement)**
+**→ [Every business type](https://kftcda.com/for)**, each with an example site: see one for a
+[plumber](https://kftcda.com/for/plumbing/example), a [salon](https://kftcda.com/for/salons-barbers/example) or a
+[restaurant](https://kftcda.com/for/restaurants/example).
 
 Before this I was Director of Engineering at Zynga, CTO at Booyah and a tech lead at Electronic Arts, and I wrote
 embedded C++ and Rust firmware for DC fast chargers. You work directly with the engineer doing the work.
@@ -36,7 +42,8 @@ rules are data a team can read, argue with and version.
 
 ## Elsewhere
 
-- Site: [kevinferron.com](https://kevinferron.com) · [Lab](https://kevinferron.com/lab) · [Repos](https://kevinferron.com/lab/repos)
+- Business: [kftcda.com](https://kftcda.com) · [Websites](https://kftcda.com/websites) · [AI Assistants](https://kftcda.com/ai-enablement) · [Contact](https://kftcda.com/contact)
+- Personal site: [kevinferron.com](https://kevinferron.com) · [Lab](https://kevinferron.com/lab) · [Repos](https://kevinferron.com/lab/repos)
 - LinkedIn: [linkedin.com/in/kferron](https://www.linkedin.com/in/kferron)
 - X: [@KevinFerron](https://x.com/KevinFerron)
 - Email: [kcf@kevinferron.com](mailto:kcf@kevinferron.com)
