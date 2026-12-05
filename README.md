@@ -1,4 +1,4 @@
-![kftcda.com: small business systems that work together. Your website, wired into your calendar, your invoices and your reviews. Kevin Ferron, developer; open source: rigswig and agent-neuron.](banner.png)
+![kftcda.com: small business systems that work together. Your website, wired into your calendar, your invoices and your reviews. Kevin Ferron, developer; open source: rigswig and agent-neuron.](banner-2026-12.png)
 
 # Kevin Ferron
 
