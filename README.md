@@ -41,13 +41,21 @@ brew install overfocus/tap/rigswig
 
 [Lab page and release notes](https://kevinferron.com/lab/rigswig) · [Homebrew tap](https://github.com/overfocus/homebrew-tap)
 
-**The agent-neuron family** is an experimental agent graph. Each agent runs in the same wrapper, and the network's
-rules are data a team can read, argue with and version.
+## agent-neuron
 
-- [agent-neuron](https://github.com/overfocus/agent-neuron): the protocol and its engines (Rust, TypeScript, Python)
-- [agent-neuron-viz](https://github.com/overfocus/agent-neuron-viz): Neuron Space, a 3D view of a network, driven by the engine over MCP
-- [agent-neuron-demos](https://github.com/overfocus/agent-neuron-demos): people and agents deciding together on the engine's desk
-- [The series on kevinferron.com](https://kevinferron.com/lab/agent-neuron)
+An experimental agent graph, separate from the kftcda.com work. Every agent runs in the same wrapper (a neuron),
+neurons link many-to-many, and the network's rules are data a team can read, argue with and version. The engine is
+written in Rust; the other projects use it to model real systems as networks.
+
+- **[agent-neuron](https://github.com/overfocus/agent-neuron)**: the protocol and its engines (Rust, TypeScript, Python).
+- **[agent-neuron-viz](https://github.com/overfocus/agent-neuron-viz)**: Neuron Space, a 3D view of a network, driven by the engine over MCP.
+- **[agent-neuron-demos](https://github.com/overfocus/agent-neuron-demos)**: people and agents deciding together on the engine's desk, watched in Neuron Space.
+- **[agent-neuron-stage](https://github.com/overfocus/agent-neuron-stage)**: a stage for networks, drawn by maxcot: a network is a cast, and a run is a performance.
+- **[agent-neuron-factory](https://github.com/overfocus/agent-neuron-factory)**: a software factory as a network, with its stages, transitions and human checkpoints in one network file.
+- **[agent-neuron-infra](https://github.com/overfocus/agent-neuron-infra)**: infrastructure as a network: machines, groups and routes as a map the engine checks, draws as a graph and audits with a run.
+
+**→ [Read the agent-neuron series on kevinferron.com](https://kevinferron.com/lab/agent-neuron)**, or
+[start with the idea](https://kevinferron.com/lab/agent-neuron/the-idea).
 
 ## Elsewhere
 
