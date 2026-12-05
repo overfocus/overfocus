@@ -1,22 +1,31 @@
-![kftcda.com: small business systems for the AI age. A website that brings customers in, AI assistants, your tools connected. Kevin Ferron, developer; open source: rigswig and agent-neuron.](banner.png)
+![kftcda.com: small business systems that work together. Your website, wired into your calendar, your invoices and your reviews. Kevin Ferron, developer; open source: rigswig and agent-neuron.](banner.png)
 
 # Kevin Ferron
 
-I'm a software developer, and I run **[KFTCDA](https://kftcda.com)**: **small business systems for the AI age**,
-built by one person in metro Detroit. A system has three parts, and each one works on its own:
+I'm a software developer, and I run **[kftcda.com](https://kftcda.com)**: **small business systems that work
+together**, built by one person in metro Detroit.
 
-1. **[The website](https://kftcda.com/websites)**: the front door. It brings customers in and is built to be found
-   on Google and in AI answers. I build it, host it and look after it, and your first month is free.
-2. **[AI Assistants](https://kftcda.com/ai-enablement)**: they draft the replies, quotes and follow-ups, and a person
-   approves each one before it goes out.
-3. **[Custom development](https://kftcda.com/pricing#tiers)**: connects the tools you already use, and fixes what's
-   broken, at a fixed price in writing.
+Leads leak out of small businesses. A missed call at 9pm. A quote that sat in an inbox. An invoice nobody chased.
+I wire your website into your calendar, your invoices and your reviews, so nothing slips. You say yes before
+anything goes out.
 
-**→ [Start with the website](https://kftcda.com/websites)** · **[Find your kind of business](https://kftcda.com/concierge)** · **[Prices](https://kftcda.com/pricing)**
+It goes in three steps:
 
-**→ [Every business type](https://kftcda.com/for)**, each with an example site: see one for a
-[plumber](https://kftcda.com/for/plumbing/example), a [salon](https://kftcda.com/for/salons-barbers/example) or a
-[restaurant](https://kftcda.com/for/restaurants/example).
+1. **Plan: [The Schematic](https://kftcda.com/pricing).** Before I build anything, I map your business: the tools
+   you use, what should connect to what, and where things fall through the cracks. You get the plan in writing,
+   and its fee counts toward your build.
+2. **Build.** One fixed price, agreed in writing. **Plugged in** is your website with analytics, reviews, booking,
+   payments and email wired in. **Wired** adds your CRM, your invoicing and the
+   [automations](https://kftcda.com/automations) that pass things between your tools. **Custom** is back-end and
+   cloud work, and custom apps.
+3. **Run.** Once it's live, I keep it that way: hosting, the connections kept working when other services change,
+   small changes, and a monthly note on what came in. No minimum term, and if you stop, the code and content are
+   yours.
+
+**→ [Book a call](https://kftcda.com/contact)** · **[See how pricing works](https://kftcda.com/pricing)** · **[Find your kind of business](https://kftcda.com/for)**
+
+Every kind of business gets its own page: see the ones for [plumbers](https://kftcda.com/for/plumbing),
+[salons and barbers](https://kftcda.com/for/salons-barbers) or [restaurants](https://kftcda.com/for/restaurants).
 
 Before this I was Director of Engineering at Zynga, CTO at Booyah and a tech lead at Electronic Arts, and I wrote
 embedded C++ and Rust firmware for DC fast chargers. You work directly with the engineer doing the work.
@@ -42,7 +51,7 @@ rules are data a team can read, argue with and version.
 
 ## Elsewhere
 
-- Business: [kftcda.com](https://kftcda.com) · [Websites](https://kftcda.com/websites) · [AI Assistants](https://kftcda.com/ai-enablement) · [Contact](https://kftcda.com/contact)
+- Business: [kftcda.com](https://kftcda.com) · [Pricing](https://kftcda.com/pricing) · [Automations](https://kftcda.com/automations) · [Contact](https://kftcda.com/contact)
 - Personal site: [kevinferron.com](https://kevinferron.com) · [Lab](https://kevinferron.com/lab) · [Repos](https://kevinferron.com/lab/repos)
 - LinkedIn: [linkedin.com/in/kferron](https://www.linkedin.com/in/kferron)
 - X: [@KevinFerron](https://x.com/KevinFerron)
